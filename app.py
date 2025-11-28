@@ -15,7 +15,7 @@ def load_model():
 model, scaler = load_model()
 
 # App title
-st.title('🏠 House Price Prediction App')
+st.title('🏠 Lumo')
 st.write('Predict California house prices using machine learning')
 
 # Sidebar for inputs
